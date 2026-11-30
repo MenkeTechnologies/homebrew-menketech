@@ -2,27 +2,27 @@ class Kotlinrs < Formula
   desc "Compiled Kotlin runtime on the fusevm bytecode VM + Cranelift JIT (no JVM)"
   homepage "https://github.com/MenkeTechnologies/kotlinrs"
   license "MIT"
-  version "0.1.11"
+  version "0.1.12"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/kotlinrs/releases/download/v0.1.11/kotlinrs-v0.1.11-aarch64-apple-darwin.tar.gz"
-      sha256 "65a9f98206e70b16dc579f119126103300f98bfec617c7c20d0c9b4b26fbd868"
+      url "https://github.com/MenkeTechnologies/kotlinrs/releases/download/v0.1.12/kotlinrs-v0.1.12-aarch64-apple-darwin.tar.gz"
+      sha256 "0096f33e5efcf98fdcd059d666ec6b711459fb4bf36e10a02da559499c1e3682"
     end
     on_intel do
-      url "https://github.com/MenkeTechnologies/kotlinrs/releases/download/v0.1.11/kotlinrs-v0.1.11-x86_64-apple-darwin.tar.gz"
-      sha256 "3cd76287c6874c75d08b58d6e2e7522bc84a3d82c7f4cb4a4487513f187caaf2"
+      url "https://github.com/MenkeTechnologies/kotlinrs/releases/download/v0.1.12/kotlinrs-v0.1.12-x86_64-apple-darwin.tar.gz"
+      sha256 "42df677bd1bc517ec87834a71e9f3c629a9bbe82c033ee245a4b4aaa9c4f3149"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MenkeTechnologies/kotlinrs/releases/download/v0.1.11/kotlinrs-v0.1.11-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9e2969ad5d40bb00addcedf1d60f5ed8af637ab0e71c3c5bec56d5ec495d115b"
+      url "https://github.com/MenkeTechnologies/kotlinrs/releases/download/v0.1.12/kotlinrs-v0.1.12-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1dd7baec275c8bad3257d33c07ac1a7719931fdc71bb4f5a61c61f844599a5dc"
     end
     on_arm do
-      url "https://github.com/MenkeTechnologies/kotlinrs/releases/download/v0.1.11/kotlinrs-v0.1.11-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "693985a87a9c98671fbd95a5f6b1c6155bab7b69b21c971ea6986717b7485454"
+      url "https://github.com/MenkeTechnologies/kotlinrs/releases/download/v0.1.12/kotlinrs-v0.1.12-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bf8d68a81621757d40c6b8d833cfae30034e6db57bf5c341fc231d26cf543b05"
     end
   end
 
@@ -36,6 +36,6 @@ class Kotlinrs < Formula
   end
 
   # Static musl tarballs also published at this release:
-  #   kotlinrs-v0.1.11-x86_64-unknown-linux-musl.tar.gz  sha256: b44575b23bfe543e3092e0ff033089398ec696c0d534f689e4b8e32f7fc61b66
-  #   kotlinrs-v0.1.11-aarch64-unknown-linux-musl.tar.gz  sha256: 6834f1392b1258baf7fc599fd97aaa7bf226cce0d333a3bbb8e3b211db730759
+  #   kotlinrs-v0.1.12-x86_64-unknown-linux-musl.tar.gz  sha256: c105e6cb470d4ed02458445b3d39dcaebf5700f582aa3ddd2176f8a4aa4d8adc
+  #   kotlinrs-v0.1.12-aarch64-unknown-linux-musl.tar.gz  sha256: 654600bc00edc593acaab5955a7d9f72eab5226920aabab8d4f5b66449da8dd3
 end
