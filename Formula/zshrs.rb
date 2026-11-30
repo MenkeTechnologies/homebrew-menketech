@@ -2,27 +2,27 @@ class Zshrs < Formula
   desc "First compiled Unix shell — drop-in zsh with bytecode JIT, AOP, worker pool"
   homepage "https://github.com/MenkeTechnologies/zshrs"
   license "MIT"
-  version "0.13.86"
+  version "0.13.87"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.86/zshrs-v0.13.86-aarch64-apple-darwin.tar.gz"
-      sha256 "2fd5512f4467dfbc6cc895c22201bc4af65b3d726e36664bc422dc67014e9182"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.87/zshrs-v0.13.87-aarch64-apple-darwin.tar.gz"
+      sha256 "855471d4c3d1c401d3569166b05d0f2251b406645d5e6fb0f3c062fdbe27f868"
     end
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.86/zshrs-v0.13.86-x86_64-apple-darwin.tar.gz"
-      sha256 "4a3e76fa60cea3a2540283e694a704d9c8be66f1ea290343edb48cd68a8fd321"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.87/zshrs-v0.13.87-x86_64-apple-darwin.tar.gz"
+      sha256 "25159f2b7dc4ed4a0285ad064714ff8570ba4434ef171fb3f651cb18fa5d4fa4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.86/zshrs-v0.13.86-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "96e711ad6bab097645354ecaa1dfa2d3c5316d4e77cb6497cc5ededa6f75fd89"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.87/zshrs-v0.13.87-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4467fb5b78b5e35589eb4706ff22db017d93386cb78b9bdb6fceb6824563ca1f"
     end
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.86/zshrs-v0.13.86-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3d161e316d450bde294a6a16422970e0bac31e7e16b653e8cee0cdc65e364b0b"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.87/zshrs-v0.13.87-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "35b69de66a832c6da4e46525ac4d844cef7b07da2bfd73dcc9561469900bf76d"
     end
   end
 
@@ -36,6 +36,6 @@ class Zshrs < Formula
   end
 
   # Static musl tarballs also published at this release:
-  #   zshrs-v0.13.86-x86_64-unknown-linux-musl.tar.gz  sha256: 8a284d222aa59939c1f5d0ab61650a49ded695fa3ef9d5503cd27ef2de39b449
-  #   zshrs-v0.13.86-aarch64-unknown-linux-musl.tar.gz  sha256: e25101bcfdfad8ded81d5ced59a0d4767168c610b996f238cb75b222f5d8ee0e
+  #   zshrs-v0.13.87-x86_64-unknown-linux-musl.tar.gz  sha256: ddb029f896ca4077a08ab12875e1c1a7a2ef6dac7bba7a0ab8d146218314ff75
+  #   zshrs-v0.13.87-aarch64-unknown-linux-musl.tar.gz  sha256: 65a70f25ba03171cd27806e58d76158452d05e8ec5c337d05591e678592b2482
 end
