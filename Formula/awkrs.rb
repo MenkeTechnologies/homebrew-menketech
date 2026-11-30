@@ -2,23 +2,23 @@ class Awkrs < Formula
   desc "AWK in Rust — bytecode VM + Cranelift JIT + persistent rkyv bytecode cache"
   homepage "https://github.com/MenkeTechnologies/awkrs"
   license "MIT"
-  version "0.5.9"
+  version "0.5.10"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/awkrs/releases/download/v0.5.9/awkrs-v0.5.9-aarch64-apple-darwin.tar.gz"
-      sha256 "761c04e9cd399dcd49aed38f202d561941ecbc6a833affa7d5993ee594da3be5"
+      url "https://github.com/MenkeTechnologies/awkrs/releases/download/v0.5.10/awkrs-v0.5.10-aarch64-apple-darwin.tar.gz"
+      sha256 "91f1c4cec1ce40c5250cd618b245f549daeaffb9919fec43f5ab967ec211042d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MenkeTechnologies/awkrs/releases/download/v0.5.9/awkrs-v0.5.9-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cefb03f75c8b98a0cc4ea793a5665557cc3a10827eaa04aeaeb543940ba0fcc5"
+      url "https://github.com/MenkeTechnologies/awkrs/releases/download/v0.5.10/awkrs-v0.5.10-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5656e7f4e67fe987a737e1c420a781a7570f3e41f44f64275e3e7183e115c5c5"
     end
     on_arm do
-      url "https://github.com/MenkeTechnologies/awkrs/releases/download/v0.5.9/awkrs-v0.5.9-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8b9c03c2ad52d5996feb0dd7587ecad8a928cdd1ac721c6aea60d6a00845498c"
+      url "https://github.com/MenkeTechnologies/awkrs/releases/download/v0.5.10/awkrs-v0.5.10-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7d117c8063ce676c2eab1aa3f1dc84cce29ade0b0e4f66d14e35f9f792118a8e"
     end
   end
 
