@@ -2,27 +2,27 @@ class GoRs < Formula
   desc "Compiled Go runtime on the fusevm bytecode VM + Cranelift JIT"
   homepage "https://github.com/MenkeTechnologies/go-rs"
   license "MIT"
-  version "0.1.15"
+  version "0.1.16"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/go-rs/releases/download/v0.1.15/go-rs-v0.1.15-aarch64-apple-darwin.tar.gz"
-      sha256 "c7db56a87059850d90f77f5705e40a7e1a9145c27535c94ea58dfd1da4125fc9"
+      url "https://github.com/MenkeTechnologies/go-rs/releases/download/v0.1.16/go-rs-v0.1.16-aarch64-apple-darwin.tar.gz"
+      sha256 "68b989f1882cdd4782222339f64ea4fa1a5ed79da5a29a16b3e910160841d8cd"
     end
     on_intel do
-      url "https://github.com/MenkeTechnologies/go-rs/releases/download/v0.1.15/go-rs-v0.1.15-x86_64-apple-darwin.tar.gz"
-      sha256 "74a9af5bd8ba491eb6b7fb034a582a7f53fee9a47b9b2f9e718697ae7577e5dc"
+      url "https://github.com/MenkeTechnologies/go-rs/releases/download/v0.1.16/go-rs-v0.1.16-x86_64-apple-darwin.tar.gz"
+      sha256 "5e640cecec3cb0208273486377d72309bd4ecfc9634b9a9b5c741bffdf3c13ec"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MenkeTechnologies/go-rs/releases/download/v0.1.15/go-rs-v0.1.15-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "822df1fd2527fb37d329b260cef0214a75237e83e446863dc7980357b2946e6a"
+      url "https://github.com/MenkeTechnologies/go-rs/releases/download/v0.1.16/go-rs-v0.1.16-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "976e059d1a009a71f65b277bed4c16e20e7158faf645bf25786e545f338bb163"
     end
     on_arm do
-      url "https://github.com/MenkeTechnologies/go-rs/releases/download/v0.1.15/go-rs-v0.1.15-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d2e622eac6334f40c0b0ea2cbd65afa91a139aafdf12e1ed9c260fe4b5de5daa"
+      url "https://github.com/MenkeTechnologies/go-rs/releases/download/v0.1.16/go-rs-v0.1.16-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d667e2db9474d7f02b0715e09cd11e4586847b34cc4e70e4137289ba2b3dee07"
     end
   end
 
@@ -35,6 +35,6 @@ class GoRs < Formula
   end
 
   # Static musl tarballs also published at this release:
-  #   go-rs-v0.1.15-x86_64-unknown-linux-musl.tar.gz  sha256: b5ad0f5c35056bce64cfe46433637b00a3500ed66c24adff4bc8e032429323ba
-  #   go-rs-v0.1.15-aarch64-unknown-linux-musl.tar.gz  sha256: 4b275e5ccdae63297809e5d95fc9d009067be92bdf2d47fcedfd69cbc1a9042b
+  #   go-rs-v0.1.16-x86_64-unknown-linux-musl.tar.gz  sha256: 7f7f68d533ed25034ff58a2eab60f829d3729587359bfc31f2455375df87ee34
+  #   go-rs-v0.1.16-aarch64-unknown-linux-musl.tar.gz  sha256: 2218096c0e184ebf5091e092fd595a9776f19c1a1e3f942d726cac318a0f640c
 end
