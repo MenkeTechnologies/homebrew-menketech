@@ -3,27 +3,27 @@ class ZshrsAll < Formula
   homepage "https://github.com/MenkeTechnologies/zshrs"
   license "MIT"
   conflicts_with "zshrs", because: "both install zshrs and zd"
-  version "0.13.85"
+  version "0.13.86"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.85/zshrs-all-v0.13.85-aarch64-apple-darwin.tar.gz"
-      sha256 "ba9b3e55a6093a9d931870a973b8a5bdfaa0d5adb101332abfd6dc108dab956a"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.86/zshrs-all-v0.13.86-aarch64-apple-darwin.tar.gz"
+      sha256 "48c338ca963a784942f9f7e407f6ef6aa4c777f079019e671cd2283ed7524c88"
     end
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.85/zshrs-all-v0.13.85-x86_64-apple-darwin.tar.gz"
-      sha256 "a7ecb7b4deabf49fd01a2a25594c529f2bc94cac2b5ca1762763a230b8ee35d1"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.86/zshrs-all-v0.13.86-x86_64-apple-darwin.tar.gz"
+      sha256 "459b41e6576bc52d394ead240212dc66c7021b093fb9159699f71dbcc4dc3f37"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.85/zshrs-all-v0.13.85-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "51700a9cb352fb38db36d312b0f444a3fb2f65a35daa4bd988480ef16ae74318"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.86/zshrs-all-v0.13.86-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b75e1f73f74584e8d78f6b1359d68fc00fa59ab810d71a5020bc403b89315056"
     end
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.85/zshrs-all-v0.13.85-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "161123d475a186ffc82d62bdcf904d2548426a89fe4a22ab5552d89617581026"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.86/zshrs-all-v0.13.86-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "80cbcacedbc211c209157403c034045c2a342516d40f3222b292832b41a414b3"
     end
   end
 
@@ -41,6 +41,6 @@ class ZshrsAll < Formula
   end
 
   # Static musl tarballs also published at this release:
-  #   zshrs-all-v0.13.85-x86_64-unknown-linux-musl.tar.gz  sha256: 86d0c1a4f4639b08cd2bbc65b65e29356032d9751980018f51c12bfb1406ee98
-  #   zshrs-all-v0.13.85-aarch64-unknown-linux-musl.tar.gz  sha256: 59e90e61978c4239da08257557488caed0ca87abfd0539392301b53203fbb6d0
+  #   zshrs-all-v0.13.86-x86_64-unknown-linux-musl.tar.gz  sha256: c25e347f4854845ade852565f7b2145eb6fee83f98880064d3826881b09b8364
+  #   zshrs-all-v0.13.86-aarch64-unknown-linux-musl.tar.gz  sha256: c938944e547edd5643eed073df0fca67fd4db0146e35eb67a00b0bb8a820c667
 end
