@@ -2,27 +2,27 @@ class Javars < Formula
   desc "Compiled Java runtime on the fusevm bytecode VM + Cranelift JIT (no JVM)"
   homepage "https://github.com/MenkeTechnologies/javars"
   license "MIT"
-  version "0.1.14"
+  version "0.1.15"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/javars/releases/download/v0.1.14/javars-v0.1.14-aarch64-apple-darwin.tar.gz"
-      sha256 "27eb6c535ddeda99a0f8e4da068f3be5778abf0218f586b8231feed51cac0cc3"
+      url "https://github.com/MenkeTechnologies/javars/releases/download/v0.1.15/javars-v0.1.15-aarch64-apple-darwin.tar.gz"
+      sha256 "4d2dfe8ec2e6a44f44f3c3c212fe450319ef43f9880ede20aa388edd8491269f"
     end
     on_intel do
-      url "https://github.com/MenkeTechnologies/javars/releases/download/v0.1.14/javars-v0.1.14-x86_64-apple-darwin.tar.gz"
-      sha256 "3b131dbe9e71a16f3d2a74f1d37914ebecfb360a36e5d4c068e141a11e86bdd5"
+      url "https://github.com/MenkeTechnologies/javars/releases/download/v0.1.15/javars-v0.1.15-x86_64-apple-darwin.tar.gz"
+      sha256 "94f5e4a57e61e657720309288726b5a23cc5ad17593c5c7c8cc51c25ea1dda0d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MenkeTechnologies/javars/releases/download/v0.1.14/javars-v0.1.14-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ce8c1f8c343a051fa29074ab8666d703e3cea5300b5b7731331b1c5c35f88585"
+      url "https://github.com/MenkeTechnologies/javars/releases/download/v0.1.15/javars-v0.1.15-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "82fcf68487f6bae7c911227b670206a8febf10df455be3fc1d76841e9af38ac3"
     end
     on_arm do
-      url "https://github.com/MenkeTechnologies/javars/releases/download/v0.1.14/javars-v0.1.14-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "63a50e80c462db7a368831c8880deba934f4e01c0e3c3bb1ba958b7b8f04505a"
+      url "https://github.com/MenkeTechnologies/javars/releases/download/v0.1.15/javars-v0.1.15-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3cca23d7db975105fb5e1908ecd73fd17acfd7cd3a272674577b30e7b1449720"
     end
   end
 
@@ -36,6 +36,6 @@ class Javars < Formula
   end
 
   # Static musl tarballs also published at this release:
-  #   javars-v0.1.14-x86_64-unknown-linux-musl.tar.gz  sha256: 4fc353b699403b503578bd9d6a3874b4fd83eccf2a0df5dfd5243343ff94ede6
-  #   javars-v0.1.14-aarch64-unknown-linux-musl.tar.gz  sha256: 67c93bca4545057e10b1741c5d6567a7f0e83c8d01f1732e28c23c89f95a8af9
+  #   javars-v0.1.15-x86_64-unknown-linux-musl.tar.gz  sha256: 98c509f59220d7e184fc72ae932cad827c8938d3117d46c09280fd2eeb5d3f01
+  #   javars-v0.1.15-aarch64-unknown-linux-musl.tar.gz  sha256: f331fa30d9509751f211eaa24f2b8a8eab71cbdf7b5c1ce593996d8f6cde04dc
 end
