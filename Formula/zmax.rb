@@ -2,23 +2,23 @@ class Zmax < Formula
   desc "Modal text editor in Rust — vim/emacs keymaps"
   homepage "https://github.com/MenkeTechnologies/zmax"
   license "MPL-2.0"
-  version "0.4.80"
+  version "0.4.81"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/zmax/releases/download/v0.4.80/zmax-v0.4.80-aarch64-apple-darwin.tar.gz"
-      sha256 "304b7a5c8963e5b7faa5a865cb18c4bc72d8bf0fd1c4c690446dba0af7e192fd"
+      url "https://github.com/MenkeTechnologies/zmax/releases/download/v0.4.81/zmax-v0.4.81-aarch64-apple-darwin.tar.gz"
+      sha256 "06b5ffed0567573b845a58f4d2c9a8299ee0d10ae5d754ef1e7a2202931886f0"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MenkeTechnologies/zmax/releases/download/v0.4.80/zmax-v0.4.80-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "753278ebef89e92cfbe3292a376e4d7ea1db0dc634d85f7a12237be9aaca4a9f"
+      url "https://github.com/MenkeTechnologies/zmax/releases/download/v0.4.81/zmax-v0.4.81-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "34f44428e56b51a27cfaccefb2ad4d36ec49d988cca581cf11a7b8c05ba47701"
     end
     on_arm do
-      url "https://github.com/MenkeTechnologies/zmax/releases/download/v0.4.80/zmax-v0.4.80-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "09c06101c857b08e0d41d3469e74ff1ad0c4ae883c148178fe9fbe53a2a6e1a3"
+      url "https://github.com/MenkeTechnologies/zmax/releases/download/v0.4.81/zmax-v0.4.81-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5c1f99bc7f59758eeb6e1961da6aad01f8e9df4c1dd150df300aa6fc8ec14323"
     end
   end
 
