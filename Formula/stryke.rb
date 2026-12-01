@@ -2,27 +2,27 @@ class Stryke < Formula
   desc "The 2nd fastest dynamic language — parallel Perl 5 interpreter in Rust"
   homepage "https://github.com/MenkeTechnologies/strykelang"
   license "MIT"
-  version "0.17.62"
+  version "0.17.63"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/strykelang/releases/download/v0.17.62/stryke-v0.17.62-aarch64-apple-darwin.tar.gz"
-      sha256 "e8a2c87dcb054bb94a703f6bd05c80202aab694a6b2e37691a1e33645d90f6ae"
+      url "https://github.com/MenkeTechnologies/strykelang/releases/download/v0.17.63/stryke-v0.17.63-aarch64-apple-darwin.tar.gz"
+      sha256 "e4ea713284673045042ded8fb60afb7e25a5cef642b09975772ea86e36c09660"
     end
     on_intel do
-      url "https://github.com/MenkeTechnologies/strykelang/releases/download/v0.17.62/stryke-v0.17.62-x86_64-apple-darwin.tar.gz"
-      sha256 "802a11f9cc5ca92e2b8577c11e4ac262bae8d35c2135833f1698779dcf048720"
+      url "https://github.com/MenkeTechnologies/strykelang/releases/download/v0.17.63/stryke-v0.17.63-x86_64-apple-darwin.tar.gz"
+      sha256 "ca1176cb8971e64e88fd20da15a078529c55ee250cc5724a35aee59b4e0ba414"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MenkeTechnologies/strykelang/releases/download/v0.17.62/stryke-v0.17.62-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "401ce9d07b26a337c243458d94e48e3deb29660d1ef3c02827e51bdced650ee0"
+      url "https://github.com/MenkeTechnologies/strykelang/releases/download/v0.17.63/stryke-v0.17.63-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c9912ace3731069ead9da0defb23e60ae77042944f667687719359f8a2469304"
     end
     on_intel do
-      url "https://github.com/MenkeTechnologies/strykelang/releases/download/v0.17.62/stryke-v0.17.62-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f0a89c832aba2093dce390d2e44be5e4466a43df684387a4d699e774e6464fbb"
+      url "https://github.com/MenkeTechnologies/strykelang/releases/download/v0.17.63/stryke-v0.17.63-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "21638c63797ac26c807f7fb4798821a418e7de63601dfe21af9c55d52dc715fb"
     end
   end
 
