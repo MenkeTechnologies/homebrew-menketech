@@ -4,27 +4,27 @@ class ZshrsNative < Formula
   license "MIT"
   conflicts_with "zshrs", because: "both install zshrs"
   conflicts_with "zshrs-all", because: "both install zshrs"
-  version "0.1.56"
+  version "0.1.57"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.56/zshrs-native-v0.1.56-aarch64-apple-darwin.tar.gz"
-      sha256 "b9e91ae5dbb7b9336d2ee3bad42edfe5d4c1bf5d5f4920e58b27b1998f817a3e"
+      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.57/zshrs-native-v0.1.57-aarch64-apple-darwin.tar.gz"
+      sha256 "d4787d1f9896210410f20bac855459becdd010d84b4b75f66dabe5b192b5327b"
     end
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.56/zshrs-native-v0.1.56-x86_64-apple-darwin.tar.gz"
-      sha256 "f0ca2e2f499610e7e446d7fc70ec762d6acc71aeeea58422c1f0fad2b53af816"
+      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.57/zshrs-native-v0.1.57-x86_64-apple-darwin.tar.gz"
+      sha256 "8d572d88db25f5460ea4f2a7cd19d80033866121842405ec7094853b1d4938c0"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.56/zshrs-native-v0.1.56-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f49726e11c50bd51c6e3238bc02b8f38e0f0752d0681da415e2b5c4d30da87f7"
+      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.57/zshrs-native-v0.1.57-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cba67672af2a67f5f7dab236af4932734209e7018914862f2f2ec291f0bda868"
     end
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.56/zshrs-native-v0.1.56-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c580840b2de5cc71c06c504f7331a29a938a524b2a1402251fb82f96ea5ae6a2"
+      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.57/zshrs-native-v0.1.57-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4efda82d84e144185a9f5f39d1698b8e1618c68b1fef22b390aee5faadcedd63"
     end
   end
 
@@ -37,6 +37,6 @@ class ZshrsNative < Formula
   end
 
   # Static musl tarballs also published at this release:
-  #   zshrs-native-v0.1.56-x86_64-unknown-linux-musl.tar.gz  sha256: b0eeda559cadeda95da4737a16db8664c7012cfacb215f252ca5a48badc01e9b
-  #   zshrs-native-v0.1.56-aarch64-unknown-linux-musl.tar.gz  sha256: 1adf970fcd7f86785a683d8043a4cc232e6c043ac3fcf0e664c923d04c7cfa3c
+  #   zshrs-native-v0.1.57-x86_64-unknown-linux-musl.tar.gz  sha256: 91f30ae4581c84edaac89121679cad2f33e120f9e595c820d5c30300d6bc9803
+  #   zshrs-native-v0.1.57-aarch64-unknown-linux-musl.tar.gz  sha256: 77395e57a72e8c9191bbb17166604c77bfb39f9e70edc2693390e18dfd4ad794
 end
