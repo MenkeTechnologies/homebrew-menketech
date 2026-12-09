@@ -4,27 +4,27 @@ class ZshrsDaemon < Formula
   license "MIT"
   conflicts_with "zshrs-all", because: "both install zd and zshrs-daemon"
   conflicts_with "zshrs", because: "both install zd"
-  version "0.13.87"
+  version "0.13.88"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.87/zshrs-all-v0.13.87-aarch64-apple-darwin.tar.gz"
-      sha256 "c352efd413425da22b9b621df600dfb07b23a02accac13b36305218b6d127845"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.88/zshrs-all-v0.13.88-aarch64-apple-darwin.tar.gz"
+      sha256 "8d6f3ee3a6d248d2ec9df4d3136f556d891f4856ae65d470d5a6d433ad9468a4"
     end
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.87/zshrs-all-v0.13.87-x86_64-apple-darwin.tar.gz"
-      sha256 "bbb1b9af0ef408576e710ba0d2cba2e6dbe408f311792630906360fada27dee8"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.88/zshrs-all-v0.13.88-x86_64-apple-darwin.tar.gz"
+      sha256 "7decb01c2be158647a668c3579180e4418f6e40ce4b4e78db38bd3771c8562b1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.87/zshrs-all-v0.13.87-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fd16ea1ee8f1f52b9c8627eb842d32193ad01d96d16f8adbba4aea3bbede49c1"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.88/zshrs-all-v0.13.88-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9383c4d4c837f6859dd75ebdf2a261e1b94a3484035dd1d85ae4a75a6e64d533"
     end
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.87/zshrs-all-v0.13.87-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9c2a70af57df19744ca03cc750ffbea278199cd827b77b50649274a3a63d3079"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.88/zshrs-all-v0.13.88-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "af1c9ea602762d77f78584bcbe7399ec5d69d33b0a4c5e9f35a022a2df2b9bdf"
     end
   end
 
