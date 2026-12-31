@@ -4,27 +4,27 @@ class ZshrsDaemon < Formula
   license "MIT"
   conflicts_with "zshrs-all", because: "both install zd and zshrs-daemon"
   conflicts_with "zshrs", because: "both install zd"
-  version "0.13.88"
+  version "0.13.89"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.88/zshrs-all-v0.13.88-aarch64-apple-darwin.tar.gz"
-      sha256 "8d6f3ee3a6d248d2ec9df4d3136f556d891f4856ae65d470d5a6d433ad9468a4"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.89/zshrs-all-v0.13.89-aarch64-apple-darwin.tar.gz"
+      sha256 "bb14ca452b76a8a57d129d39700fa93b0dd0be970eac5ab33db916c33058f294"
     end
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.88/zshrs-all-v0.13.88-x86_64-apple-darwin.tar.gz"
-      sha256 "7decb01c2be158647a668c3579180e4418f6e40ce4b4e78db38bd3771c8562b1"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.89/zshrs-all-v0.13.89-x86_64-apple-darwin.tar.gz"
+      sha256 "471ce43a71d44cc8e63a00de6ad2f63cf1b88d1593c36c77fcd5a7bd72c050de"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.88/zshrs-all-v0.13.88-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9383c4d4c837f6859dd75ebdf2a261e1b94a3484035dd1d85ae4a75a6e64d533"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.89/zshrs-all-v0.13.89-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ec71e0fd9f321e40b8b57522c420f2a81ecc53ae0ec83eadc41a74be31eaadb3"
     end
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.88/zshrs-all-v0.13.88-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "af1c9ea602762d77f78584bcbe7399ec5d69d33b0a4c5e9f35a022a2df2b9bdf"
+      url "https://github.com/MenkeTechnologies/zshrs/releases/download/v0.13.89/zshrs-all-v0.13.89-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "037328624ff99d8f7972b6050eb23156094e55a806aab09b1a311e4954115ac3"
     end
   end
 
