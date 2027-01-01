@@ -6,27 +6,27 @@ class ZshrsNativeAll < Formula
   conflicts_with "zshrs-all", because: "both install zshrs and zd"
   conflicts_with "zshrs-daemon", because: "both install zshrs-daemon and zd"
   conflicts_with "zshrs-native", because: "both install zshrs"
-  version "0.1.58"
+  version "0.1.59"
 
   on_macos do
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.58/zshrs-native-all-v0.1.58-aarch64-apple-darwin.tar.gz"
-      sha256 "6efbf87451751baae4fa8455db107b83d3d9af1a759f2ee974fc0306615c2fed"
+      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.59/zshrs-native-all-v0.1.59-aarch64-apple-darwin.tar.gz"
+      sha256 "df7e851db9c671cc65663b6fc91ca110214a83794e3b2e016fd74b8016ae0669"
     end
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.58/zshrs-native-all-v0.1.58-x86_64-apple-darwin.tar.gz"
-      sha256 "d5a4cfa6f62698fa93345eb9cf2684d7f69e0429cb495d6db59c3baf7d8c66c3"
+      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.59/zshrs-native-all-v0.1.59-x86_64-apple-darwin.tar.gz"
+      sha256 "3299f60099732ca2507860867a279151d4c59b26589a7c5605769a815d260241"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.58/zshrs-native-all-v0.1.58-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7026a1a3fa9b0e33dedd4515d2342a551968ace27a3fbf0bfe108aa7dd31547d"
+      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.59/zshrs-native-all-v0.1.59-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e97f3233f958548df8838caed44868ecfc7a99cbfa2ead32505eddfa5e8d94b8"
     end
     on_arm do
-      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.58/zshrs-native-all-v0.1.58-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bd9badce10a54846e239271573c75782218171689f1066448ea3f27b41fc47c1"
+      url "https://github.com/MenkeTechnologies/zshrs-native/releases/download/v0.1.59/zshrs-native-all-v0.1.59-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7c96687d6cd571a1f700f84cc7a918dad8e5475b85a9a58289962cbb1e5092c9"
     end
   end
 
